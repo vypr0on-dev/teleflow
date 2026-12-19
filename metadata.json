@@ -1,0 +1,6 @@
+{
+  "name": "TeleFlow",
+  "description": "A Telegram client using TDLib to sign in to your account and chat with people.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
